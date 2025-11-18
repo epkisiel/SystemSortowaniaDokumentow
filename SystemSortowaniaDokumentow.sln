@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SystemSortowaniaDokumentow", "SystemSortowaniaDokumentow\SystemSortowaniaDokumentow.csproj", "{794132EE-CC93-431A-92D5-D998F4B3498E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{794132EE-CC93-431A-92D5-D998F4B3498E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{794132EE-CC93-431A-92D5-D998F4B3498E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{794132EE-CC93-431A-92D5-D998F4B3498E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{794132EE-CC93-431A-92D5-D998F4B3498E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {039B425E-CD41-47E9-9818-AC0B9B597C9A}
+	EndGlobalSection
+EndGlobal
